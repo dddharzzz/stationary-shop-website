@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+  <rect width="480" height="360" fill="#e8ece5"/>
+  <circle cx="385" cy="70" r="50" fill="#d4ddd1"/>
+  <ellipse cx="241" cy="307" rx="118" ry="16" fill="#c8d0c5"/>
+  <g transform="rotate(-5 240 180)">
+    <rect x="144" y="32" width="192" height="282" rx="20" fill="#536d5e"/>
+    <rect x="160" y="48" width="160" height="70" rx="9" fill="#dce7d7"/>
+    <rect x="173" y="60" width="134" height="45" rx="4" fill="#bccfb7"/>
+    <text x="292" y="94" fill="#355747" font-family="Arial,sans-serif" font-size="27" text-anchor="end">42.0</text>
+    <g fill="#e8ede2">
+      <rect x="160" y="137" width="33" height="31" rx="7"/><rect x="202" y="137" width="33" height="31" rx="7"/><rect x="244" y="137" width="33" height="31" rx="7"/><rect x="286" y="137" width="33" height="31" rx="7"/>
+      <rect x="160" y="179" width="33" height="31" rx="7"/><rect x="202" y="179" width="33" height="31" rx="7"/><rect x="244" y="179" width="33" height="31" rx="7"/><rect x="286" y="179" width="33" height="31" rx="7"/>
+      <rect x="160" y="221" width="33" height="31" rx="7"/><rect x="202" y="221" width="33" height="31" rx="7"/><rect x="244" y="221" width="33" height="31" rx="7"/><rect x="286" y="221" width="33" height="31" rx="7"/>
+      <rect x="160" y="263" width="33" height="31" rx="7"/><rect x="202" y="263" width="33" height="31" rx="7"/><rect x="244" y="263" width="33" height="31" rx="7"/><rect x="286" y="263" width="33" height="31" rx="7"/>
+    </g>
+    <g fill="#55745e">
+      <circle cx="176" cy="153" r="4"/><circle cx="218" cy="153" r="4"/><circle cx="260" cy="153" r="4"/><circle cx="302" cy="153" r="4"/>
+      <circle cx="176" cy="195" r="4"/><circle cx="218" cy="195" r="4"/><circle cx="260" cy="195" r="4"/><circle cx="302" cy="195" r="4"/>
+      <circle cx="176" cy="237" r="4"/><circle cx="218" cy="237" r="4"/><circle cx="260" cy="237" r="4"/><circle cx="302" cy="237" r="4"/>
+      <circle cx="176" cy="279" r="4"/><circle cx="218" cy="279" r="4"/><circle cx="260" cy="279" r="4"/><circle cx="302" cy="279" r="4"/>
+    </g>
+  </g>
+</svg>
